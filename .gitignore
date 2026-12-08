@@ -1,0 +1,13 @@
+# SwiftPM / build output
+.build/
+build/
+*.xcodeproj/
+.swiftpm/
+DerivedData/
+
+# Compiled probe tools
+probe/probe
+probe/sweep
+probe/wake
+
+.DS_Store
