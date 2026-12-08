@@ -180,3 +180,8 @@ Notes:
 
 ViaBar is an independent project. It isn't affiliated with VIA, QMK,
 Epomaker or SDINNOVATION.
+
+## License
+
+[MIT](LICENSE). The bundled VIA keyboard definition
+(`Resources/Epomaker_Split70.json`) belongs to its authors.
